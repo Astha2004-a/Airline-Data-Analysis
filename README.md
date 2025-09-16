@@ -34,9 +34,6 @@ While going through the variables of the dataset, I realized that I could get so
 
 If answers to such questions could be answered, this might help governments, airport authorities, airline organizations, or third party businesses who provide services on platforms built by airport and airline industries like advertising agencies and infotainment system providers to make smart decisions while providing any service to customers.
 The government could choose locations with the least delaying/ canceling factors to build the busiest airport in their country. With more footfall on such airports, airport authorities could make more revenue allowing more and more airlines willing to land their flights at such a big airport. With such humongous/ mammoth footfall advertising agencies could throw more advertisements to customers.
-### References
- 1. $2.7 trillion in world economic activity : https://aviationbenefits.org/economic-growth/adding-value-to-the-economy/
- 2. 22.4 per cent of world traffic was from  : https://www.icao.int/annual-report-2018/Pages/the-world-of-air-transport-in-2018.aspx
 
 
 ### About the Data:
